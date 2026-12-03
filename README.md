@@ -207,7 +207,7 @@ The source is small: `src/inputs.js` (validation, idempotency key), `src/client.
 - [GitHub Topic Repositories API](https://cleanedweb.com/catalog/github-topics-repositories-api/?utm_source=github&utm_medium=run-api-action): public repositories under a topic
 - [Y Combinator Startup Jobs API](https://cleanedweb.com/catalog/y-combinator-startup-jobs-api/?utm_source=github&utm_medium=run-api-action): startup jobs with batch and salary range
 - [Craigslist Job Listings API](https://cleanedweb.com/catalog/craigslist-job-listings-api/?utm_source=github&utm_medium=run-api-action): local job posts by city and keyword
-- [Reddit Subreddit Posts API](https://cleanedweb.com/catalog/reddit-subreddit-posts-api/?utm_source=github&utm_medium=run-api-action): posts of a public subreddit
+- [Reddit Subreddit Search API](https://cleanedweb.com/catalog/reddit-subreddit-search-api/?utm_source=github&utm_medium=run-api-action): search one subreddit's posts by keyword
 - [Docker Hub Images API](https://cleanedweb.com/catalog/docker-hub-images-api/?utm_source=github&utm_medium=run-api-action): image search with pulls and stars
 - [Browse the whole catalog](https://cleanedweb.com/catalog/?utm_source=github&utm_medium=run-api-action)
 
