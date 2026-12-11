@@ -1,0 +1,16 @@
+# Weekly dependency updates. dist/ is built from src/ and the npm dependencies (ncc bundles
+# @actions/core into it), so a dependency bump needs `npm run build` and the rebuilt dist/
+# committed; the "dist/ is up to date" CI job fails a PR that skips it.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      npm-dev:
+        dependency-type: development
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

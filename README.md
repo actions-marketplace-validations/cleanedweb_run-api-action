@@ -4,9 +4,18 @@
 
 [![GitHub Marketplace](https://img.shields.io/badge/Marketplace-Run%20a%20CleanedWeb%20API-2088ff?logo=github)](https://github.com/marketplace/actions/run-a-cleanedweb-api) [![CI](https://github.com/cleanedweb/run-api-action/actions/workflows/ci.yml/badge.svg)](https://github.com/cleanedweb/run-api-action/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/cleanedweb/run-api-action/blob/main/LICENSE)
 
-A GitHub Action that runs a [CleanedWeb](https://cleanedweb.com/?utm_source=github&utm_medium=run-api-action) catalog API and writes the records to a file in your workspace. Use it to keep a dataset in git, refresh a CSV on a schedule, or feed the next step of a workflow.
+**Scrapers break whenever a site changes its pages.** CleanedWeb is a catalog of maintained REST APIs
+for public websites (listings, products, jobs, articles, profiles): you call an API and get structured
+records with known fields. When a site changes, CleanedWeb rebuilds its API.
 
-CleanedWeb turns public website collections into maintained REST APIs that return structured records. You get 5,000 records free once, then prepaid credit from $1 per 1,000 records; a run is charged per record delivered.
+This GitHub Action runs a [CleanedWeb](https://cleanedweb.com/?utm_source=github&utm_medium=run-api-action) catalog API and writes the records to a file in your workspace.
+
+- Keep a dataset in git, refresh a CSV on a schedule, or feed the next step of a workflow.
+- Writes `json`, `jsonl` or `csv`; outputs the record count, run id, stop reason and units charged.
+- A step retried inside the same workflow attempt gets the original run back instead of paying twice.
+- Pin an API major version so a new major cannot change your results.
+
+You get 5,000 records free once, then prepaid credit from $1 per 1,000 records; a run is charged per record delivered.
 
 ## Quick start
 
@@ -190,6 +199,17 @@ npm run build       # bundles src/ into dist/ with @vercel/ncc
 `dist/` is committed because actions run from it. CI fails if `dist/` differs from a fresh build, so run `npm run build` and commit the result with every change to `src/` or the dependencies.
 
 The source is small: `src/inputs.js` (validation, idempotency key), `src/client.js` (run, wait, error mapping), `src/format.js` (json, jsonl, csv), `src/main.js` (workflow glue).
+
+## Popular catalog APIs
+
+- [Steam Most Played Games API](https://cleanedweb.com/catalog/steam-most-played-games-api/?utm_source=github&utm_medium=run-api-action): top Steam games by current players
+- [Steam Game Reviews API](https://cleanedweb.com/catalog/steam-game-reviews-api/?utm_source=github&utm_medium=run-api-action): reviews of a game with playtime and votes
+- [GitHub Topic Repositories API](https://cleanedweb.com/catalog/github-topics-repositories-api/?utm_source=github&utm_medium=run-api-action): public repositories under a topic
+- [Y Combinator Startup Jobs API](https://cleanedweb.com/catalog/y-combinator-startup-jobs-api/?utm_source=github&utm_medium=run-api-action): startup jobs with batch and salary range
+- [Craigslist Job Listings API](https://cleanedweb.com/catalog/craigslist-job-listings-api/?utm_source=github&utm_medium=run-api-action): local job posts by city and keyword
+- [Reddit Subreddit Search API](https://cleanedweb.com/catalog/reddit-subreddit-search-api/?utm_source=github&utm_medium=run-api-action): search one subreddit's posts by keyword
+- [Docker Hub Images API](https://cleanedweb.com/catalog/docker-hub-images-api/?utm_source=github&utm_medium=run-api-action): image search with pulls and stars
+- [Browse the whole catalog](https://cleanedweb.com/catalog/?utm_source=github&utm_medium=run-api-action)
 
 ## Links
 
